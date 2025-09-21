@@ -1,0 +1,87 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Tokyo",
+      "email": "tokyo@example.com",
+      "password": "123"
+    },
+    {
+      "id": "2",
+      "name": "Amr Yasser",
+      "email": "amr10tuf@gmail.com",
+      "password": "amr77aswe"
+    },
+    {
+      "id": "c32d",
+      "name": "eng aya",
+      "email": "text@gmail.com",
+      "password": "123"
+    }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "name": "احببت وغدا",
+      "price": "$21",
+      "rating": "4.7 ★",
+      "image": "./public/احببت وغدا.jpg"
+    },
+    {
+      "id": 2,
+      "name": "أوبال",
+      "price": "$25",
+      "rating": "4.9 ★",
+      "image": "./public/اوبال.jpg"
+    },
+    {
+      "id": 3,
+      "name": "جلسات نفسية",
+      "price": "$19",
+      "rating": "4.0 ★",
+      "image": "./public/جلسات نفسيه.jpg"
+    },
+    {
+      "id": 4,
+      "name": "IT STARTS WITH US",
+      "price": "$20",
+      "rating": "4.3 ★",
+      "image": "./public/IT STARTS WITH US.jpg"
+    },
+    {
+      "id": 5,
+      "name": "واحة يعقوب",
+      "price": "$25",
+      "rating": "4.5 ★",
+      "image": "./public/واحه اليعقوب.jpg"
+    },
+    {
+      "id": 6,
+      "name": "جسمك يتذكر كل شيء",
+      "price": "$20",
+      "rating": "4.2 ★",
+      "image": "./public/جسمك يتذكر كل شئ.jpg"
+    },
+    {
+      "id": 7,
+      "name": "ياسمين العودة",
+      "price": "$18",
+      "rating": "3.9 ★",
+      "image": "./public/ياسمين العوده.jpg"
+    },
+    {
+      "id": 8,
+      "name": "المريضة الصامتة",
+      "price": "$23",
+      "rating": "4.0 ★",
+      "image": "./public/المريضه الصامته.jpg"
+    },
+    {
+      "id": 9,
+      "name": "تعلّم كأنك أينشتاين",
+      "price": "$12",
+      "rating": "3.7 ★",
+      "image": "./public/تعلم كأنك اينشتين.jpg"
+    }
+  ]
+}

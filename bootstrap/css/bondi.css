@@ -1,0 +1,12 @@
+:root {
+  --dark: #780000;
+}
+body {
+  font-family: "Roboto", sans-serif;
+  height: 10000px;
+}
+/*Start Navbar*/
+.navbar {
+  background-color: var(--dark);
+}
+/*End Navbar*/
